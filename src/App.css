@@ -1,0 +1,156 @@
+@import "tailwindcss";
+
+
+
+/* Fixed Range Slider Styles */
+.slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+.slider-thumb::-webkit-slider-track {
+  background: transparent;
+  border: none;
+  height: 8px;
+}
+
+.slider-thumb::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  background: #06b6d4;
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  border: 3px solid #ffffff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+  position: relative;
+}
+
+.slider-thumb::-moz-range-track {
+  background: transparent;
+  border: none;
+  height: 8px;
+}
+
+.slider-thumb::-moz-range-thumb {
+  background: #06b6d4;
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  border: 3px solid #ffffff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+  border: none;
+}
+
+.slider-thumb:hover::-webkit-slider-thumb {
+  background: #0891b2;
+  transform: scale(1.1);
+  transition: all 0.2s ease;
+}
+
+.slider-thumb:hover::-moz-range-thumb {
+  background: #0891b2;
+  transform: scale(1.1);
+  transition: all 0.2s ease;
+}
+
+.slider-thumb:active::-webkit-slider-thumb {
+  background: #0e7490;
+  transform: scale(1.2);
+}
+
+.slider-thumb:active::-moz-range-thumb {
+  background: #0e7490;
+  transform: scale(1.2);
+}
+
+/* Mobile optimizations for 320px and up */
+@media (max-width: 320px) {
+  .grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  
+  .gap-3 {
+    gap: 0.5rem;
+  }
+  
+  .p-3 {
+    padding: 0.5rem;
+  }
+
+  .text-sm {
+    font-size: 0.75rem;
+  }
+
+  .px-4 {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+
+  .py-3 {
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+  }
+
+  /* Ensure product cards fit nicely on very small screens */
+  .product-card {
+    min-height: 280px;
+  }
+
+  .product-card img {
+    height: 120px;
+  }
+
+  /* Make range sliders more touch-friendly on mobile */
+  .slider-thumb::-webkit-slider-thumb {
+    height: 24px;
+    width: 24px;
+  }
+
+  .slider-thumb::-moz-range-thumb {
+    height: 24px;
+    width: 24px;
+  }
+}
+
+@media (min-width: 321px) and (max-width: 375px) {
+  .grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Smooth transitions */
+* {
+  transition: all 0.2s ease;
+}
+
+/* Focus states */
+button:focus,
+input:focus,
+select:focus {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
